@@ -1,0 +1,72 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-16);
+  position: relative;
+}
+
+.recommended {
+  outline: 1px solid var(--accent);
+  outline-offset: 0;
+}
+
+.recommendedBadge {
+  position: absolute;
+  top: var(--space-16);
+  right: var(--space-16);
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-circle);
+  background: var(--surface-glass-strong);
+  box-shadow: var(--shadow-hairline);
+  color: var(--text-heading);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: var(--fs-heading-sm);
+  font-weight: var(--weight-medium);
+  color: var(--text-heading);
+}
+
+.requirement {
+  font-size: var(--fs-body-sm);
+  color: var(--text-helper);
+}
+
+.fileRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  width: 100%;
+  padding-block: var(--space-12);
+  margin-top: auto;
+  border-top: 1px solid var(--border-hairline);
+  color: var(--text-muted);
+  font-size: var(--fs-body-sm);
+}
+
+.fileLabel {
+  font-family: var(--font-mono);
+  color: var(--text-body);
+}
+
+.size {
+  margin-left: auto;
+  color: var(--text-helper);
+}

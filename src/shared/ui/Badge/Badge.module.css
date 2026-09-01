@@ -1,0 +1,19 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-glass-strong);
+  box-shadow: var(--shadow-hairline);
+  color: var(--text-muted);
+  font-size: var(--fs-caption);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.01em;
+  backdrop-filter: blur(6px);
+}
+
+.icon {
+  display: inline-flex;
+  color: var(--accent);
+}

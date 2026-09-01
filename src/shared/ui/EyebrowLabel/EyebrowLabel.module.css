@@ -1,0 +1,40 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.flanked {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-body-sm);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.line {
+  height: 1px;
+  flex: 1;
+  max-width: 160px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--border-hairline-strong)
+  );
+}
+
+.line:last-child {
+  background: linear-gradient(
+    90deg,
+    var(--border-hairline-strong),
+    transparent
+  );
+}

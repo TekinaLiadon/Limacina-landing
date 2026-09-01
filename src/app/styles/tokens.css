@@ -1,0 +1,76 @@
+:root {
+  --palette-void-violet: #663af3;
+  --palette-violet-soft: #7c5cf6;
+  --palette-blueprint-blue: #b6d9fc;
+  --palette-ember-glow: #e46d4c;
+  --palette-signal-blue: #027dea;
+  --palette-deep-teal: #269684;
+
+  --palette-midnight-canvas: #05060f;
+  --palette-steel-plate: #2f343e;
+  --palette-gridline-blue: #3f4959;
+  --palette-fog-veil: #9da7ba;
+  --palette-moon-mist: #c7d3ea;
+  --palette-frost-glow: #d1e4fa;
+  --palette-ice-highlight: #d8ecf8;
+  --palette-sky-blue: #98c0ef;
+  --palette-pure-white: #ffffff;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --fs-caption: 0.75rem;
+  --fs-body-sm: 0.875rem;
+  --fs-body: 1rem;
+  --fs-subheading: 1.125rem;
+  --fs-heading-sm: 1.5rem;
+  --fs-heading: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);
+  --fs-heading-lg: clamp(2.25rem, 1.6rem + 2.8vw, 3.25rem);
+  --fs-display: clamp(2.75rem, 1.6rem + 5vw, 5rem);
+
+  --leading-tight: 1.14;
+  --leading-heading: 1.16;
+  --leading-body: 1.5;
+  --leading-relaxed: 1.6;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-56: 56px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-100: 100px;
+  --space-120: 120px;
+
+  --radius-badge: 6px;
+  --radius-input: 6px;
+  --radius-card: 16px;
+  --radius-modal: 16px;
+  --radius-pill: 999px;
+  --radius-circle: 9999px;
+
+  --page-max-width: 1200px;
+  --page-max-width-wide: 1360px;
+  --section-gap: clamp(72px, 5vw + 48px, 120px);
+  --card-padding: 24px;
+  --element-gap: 16px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+}

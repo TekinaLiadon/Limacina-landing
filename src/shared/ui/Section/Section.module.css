@@ -1,0 +1,8 @@
+.section {
+  padding-block: var(--section-gap);
+  scroll-margin-top: 96px;
+}
+
+.compact {
+  padding-block: calc(var(--section-gap) * 0.55);
+}

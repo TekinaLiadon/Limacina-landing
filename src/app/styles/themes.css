@@ -1,0 +1,78 @@
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: var(--palette-midnight-canvas);
+  --surface-glass: rgba(186, 214, 247, 0.03);
+  --surface-glass-strong: rgba(186, 214, 247, 0.06);
+  --surface-elevated: rgba(9, 11, 24, 0.72);
+  --surface-solid: #0a0c18;
+
+  --text-heading: var(--palette-ice-highlight);
+  --text-body: var(--palette-frost-glow);
+  --text-muted: var(--palette-moon-mist);
+  --text-helper: var(--palette-fog-veil);
+  --text-on-accent: var(--palette-pure-white);
+
+  --accent: var(--palette-void-violet);
+  --accent-hover: var(--palette-violet-soft);
+  --accent-contrast: #ffffff;
+
+  --border-hairline: rgba(186, 215, 247, 0.12);
+  --border-hairline-strong: rgba(186, 215, 247, 0.24);
+
+  --grid-line: rgba(186, 215, 247, 0.06);
+  --halo-color: rgba(124, 145, 182, 0.5);
+  --halo-violet: rgba(102, 58, 243, 0.35);
+
+  --gradient-heading: linear-gradient(
+    180deg,
+    var(--palette-ice-highlight) 0%,
+    var(--palette-sky-blue) 100%
+  );
+
+  --shadow-card: inset 0 1px 1px rgba(199, 211, 234, 0.12),
+    inset 0 24px 48px rgba(199, 211, 234, 0.05),
+    0 24px 32px rgba(6, 6, 14, 0.7);
+  --shadow-float: inset 0 1px 1px rgba(216, 236, 248, 0.2),
+    inset 0 24px 48px rgba(168, 216, 245, 0.06),
+    0 16px 32px rgba(0, 0, 0, 0.3);
+  --shadow-hairline: inset 0 0 0 1px rgba(186, 215, 247, 0.12);
+  --glow-accent: 0 0 24px rgba(102, 58, 243, 0.35);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-canvas: #eef1f8;
+  --surface-glass: rgba(255, 255, 255, 0.55);
+  --surface-glass-strong: rgba(255, 255, 255, 0.75);
+  --surface-elevated: rgba(255, 255, 255, 0.85);
+  --surface-solid: #ffffff;
+
+  --text-heading: #10162b;
+  --text-body: #232a3d;
+  --text-muted: #4a5266;
+  --text-helper: #6c7488;
+  --text-on-accent: #ffffff;
+
+  --accent: var(--palette-void-violet);
+  --accent-hover: #5730e0;
+  --accent-contrast: #ffffff;
+
+  --border-hairline: rgba(31, 45, 84, 0.12);
+  --border-hairline-strong: rgba(31, 45, 84, 0.2);
+
+  --grid-line: rgba(31, 45, 84, 0.06);
+  --halo-color: rgba(120, 150, 220, 0.35);
+  --halo-violet: rgba(102, 58, 243, 0.2);
+
+  --gradient-heading: linear-gradient(180deg, #1a2140 0%, #4b34c9 100%);
+
+  --shadow-card: 0 1px 1px rgba(31, 45, 84, 0.04),
+    0 12px 32px rgba(31, 45, 84, 0.08);
+  --shadow-float: 0 2px 4px rgba(31, 45, 84, 0.06),
+    0 20px 48px rgba(31, 45, 84, 0.12);
+  --shadow-hairline: inset 0 0 0 1px rgba(31, 45, 84, 0.1);
+  --glow-accent: 0 0 24px rgba(102, 58, 243, 0.25);
+}

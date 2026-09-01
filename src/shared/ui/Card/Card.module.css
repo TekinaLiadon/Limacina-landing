@@ -1,0 +1,25 @@
+.card {
+  position: relative;
+  border-radius: var(--radius-card);
+  padding: var(--card-padding);
+  background: var(--surface-glass);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.float {
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-float);
+}
+
+.interactive {
+  transition: transform var(--duration-base) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out);
+  will-change: transform;
+}
+
+.interactive:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-float), var(--glow-accent);
+}
